@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    display: flex;
+    margin: 3vi auto;
+    width: 63vi;
+    height: 110vi;
+    background-color: black;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5vi;
+    box-shadow: 5vi 5vi 10vi black,
+                3vi 3vi 10vi rgb(90, 85, 85) inset;
+}
+input{
+    width: 55vi;
+    aspect-ratio: 7;
+    overflow: scroll;
+    margin-bottom: 4vi;
+    font-size: 10vi;
+    text-align: right;
+    color: white;
+    border: 0;
+    background-color: transparent;
+    padding: 0 ;
+}
+button.colorRed{
+    background-color: red;
+}
+input#lastExpresion{
+    color: rgb(65, 63, 63);
+    font-size: 7vi;
+    margin-bottom: 0;
+}
+h1{
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: 8vi;
+    margin-bottom: 4vi;
+    color: orange;
+}
+div{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+button{
+    padding: 4vi;
+    border-radius: 100vi;
+    width: 13vi;
+    height: 13vi;
+    font-size: 5vi;
+    display: flex;
+    justify-content: center;
+    border: 0;
+    margin: 0.5vi;
+    color: white;
+    font-size: 5vi;
+    background-color: rgb(46, 45, 44);
+    cursor: pointer;
+}
+.special-symb{
+    align-self: center;
+}
+
+#first-row button{
+    background-color: rgb(94, 91, 91);
+}
+
+button:last-child{
+    background-color: orange !important;
+}
+button:last-child:hover{
+    background-color: rgb(248, 193, 90) !important;
+}
+button:hover{
+    background-color: rgb(152, 153, 153) !important;
+}
+
+button img{
+    color: white;
+}
